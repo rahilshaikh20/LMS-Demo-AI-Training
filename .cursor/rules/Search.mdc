@@ -1,0 +1,10 @@
+---
+alwaysApply: true
+Search Engine
+---
+
+## Search users 
+
+- Implement a Serch engine textbox on the 'External Data module'
+- User should be able to search by Name, Email or Phonenumber. ADd placeholder for User containing Name, Email or Phonenumber.
+- Display results even if the string matches partial string

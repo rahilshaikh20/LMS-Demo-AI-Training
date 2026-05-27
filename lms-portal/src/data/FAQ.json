@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "question": "What courses does AI Skills 4 You offer?",
+    "answer": "We offer comprehensive training tracks in MEAN, MERN, and DevOps, covering full stack development, cloud infrastructure, and modern deployment pipelines."
+  },
+  {
+    "id": 2,
+    "question": "How do I register for a course?",
+    "answer": "Visit the Registration page, fill in your details, and select your preferred track. You will be assigned a Student role and can proceed to subscription for enrollment."
+  },
+  {
+    "id": 3,
+    "question": "What are the payment options?",
+    "answer": "We support credit card payments and regional gateways including PayPal. Visit the Subscription page to choose a plan and complete payment securely."
+  },
+  {
+    "id": 4,
+    "question": "How do I access my dashboard?",
+    "answer": "Sign in with your User ID and Password. Students, Faculty, and Admins are routed to their respective role-based dashboards automatically."
+  },
+  {
+    "id": 5,
+    "question": "Can I contact support directly?",
+    "answer": "Yes. Use the Contact page to submit inquiries via email, phone, or our support form. We respond within 24 business hours."
+  },
+  {
+    "id": 6,
+    "question": "What is the External Data section?",
+    "answer": "The External Data module consumes third-party REST APIs via Axios, demonstrating real-time industry feeds integrated into the LMS platform."
+  }
+]

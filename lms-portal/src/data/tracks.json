@@ -1,0 +1,5 @@
+[
+  { "value": "MERN", "label": "MERN Full Stack" },
+  { "value": "MEAN", "label": "MEAN Enterprise" },
+  { "value": "DevOps", "label": "DevOps & Cloud" }
+]

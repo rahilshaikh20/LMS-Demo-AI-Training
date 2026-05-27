@@ -1,0 +1,13 @@
+---
+alwaysApply: true
+External data 
+---
+
+## Get External data from JSON Placeholder
+
+- For the External data module present in the application, connect to https://jsonplaceholder.typicode.com/users to get the users data
+- Always use Axiom React library (@axiomhq/react) to connect to external API
+- Always Display the data in the table format
+- Follow the UI design used throughout the application
+- Always make the webtable responsive
+

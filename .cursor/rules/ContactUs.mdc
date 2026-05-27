@@ -1,0 +1,35 @@
+---
+alwaysApply: true
+---
+
+## Contact Us Validation
+
+- You are a senior full-stack engineer.
+- I already have a React frontend application.  
+- I want to connect it to a MySQL database managed through phpMyAdmin.
+
+- Contact Us module should have form with Name, Designation, Location, Subject, Message, Email and Phone
+- Validation should be added for Email and Phone number. Use standard business checks for both.
+- Create a 'Contact' Table in MYSQL and update the user data from contact us form to the table. Create Id as Primary key 
+- For Database connection use: http://localhost/phpmyadmin/index.php 
+- Create the Contact table under 'mysql'-> Tables and connect with the application
+- Always create an option to send another message if the user wants to.
+- ContactUs module Should have a google map integrated location as well with the below adress 
+- Use contact us Address as "Address: AWFIS 1st floor, Bhairava Milestone, Road No. 16, Neheru Nagar, Wagle Industrial Estate, Thane West, Thane, Maharashtra 400604"
+
+## Tech stack requirements:
+
+- Frontend: React
+- Backend: Node.js + Express
+- Database: MySQL
+- DatabaseName: lms_portal
+- DatabaseUser: root
+- DatabasePass: ""
+- Database management: phpMyAdmin
+- Use environment variables for secrets
+- Use async/await
+- Use REST APIs
+- Use proper folder structure
+- Add error handling and validation
+- Use CORS
+- Use JSON responses

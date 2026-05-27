@@ -1,0 +1,14 @@
+---
+alwaysApply: true
+HomePage for LMS using CUrsor
+---
+
+## Home Page Creation
+- Home Page of the LMS portal should be based on React
+- Always make all the modules of the application webresponsive
+- Home page should be responsive
+- Use bootstrap to create the responsive website
+- Always create the Single Page application
+- Always use npx to create the REACT application
+- Refer PRD document for business clarifications
+- Follow Red Noir UI design per `.cursor/rules/UIDesign.mdc` and UIDesign skill

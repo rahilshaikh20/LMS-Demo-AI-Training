@@ -1,0 +1,73 @@
+Product Requirement Document (PRD)
+Project Name: AI Skills 4 You
+1. Executive Summary & Objectives
+"AI Skills 4 You" is a responsive, Single Page Application (SPA) designed to offer comprehensive training tracks across technical domains like MEAN, MERN, and DevOps.
+The platform serves as an end-to-end learning management system (LMS) where users can browse courses, register, consume external data feeds, and complete subscriptions. It manages three core user personas (Students, Faculty, and Admins) through dedicated, role-based dashboards.
+2. User Personas & Permissions
+Role
+Permissions & Access Capabilities
+Student
+View courses, register, view public FAQ, access student dashboard, track personal progress, submit assignments, consume external data.
+Faculty
+Grade assignments, view student progress, manage assigned course modules, access faculty dashboard.
+Admin
+Full CRUD capabilities over courses and users, manage global dashboard, configure payment gateways, API integrations.
+
+3. System Architecture & Tech Stack (High-Level)
+Frontend: Single Page Application (SPA) built using React, Vue, or Angular (responsive layouts styled via Bootstrap or Angular Material).
+Backend Ecosystem: Node.js, Express (MEAN/MERN frameworks) integrating with Java / Spring Boot REST APIs.
+Data Layer: MongoDB, MySQL, or PostgreSQL.
+API Management & Integration: HTTP clients like Axios to fetch internal and external REST API endpoints; integrations with payment processors.
+4. Functional Requirements & Wireframe Mapping
+4.1 Header & Navigation (Global)
+Application Branding: Display logo/text AI Skills 4 You.
+Navigation Links: * Home, Courses, Registration, External Data, FAQ, Subscription, Contact, Sign In.
+Responsiveness: Must collapse into a standard mobile navigation burger menu on smaller screens.
+4.2 Home & Landing Elements
+Popular Courses Component: Dynamically render featured tracks (C1, C2, C3) retrieved via a backend course API.
+Course Offers Display: Dedicated visual grid highlighting current course promotional offers (c1, c2, etc.).
+External Data Consumer: A dedicated UI card or section that pulls and displays external JSON data via Axios REST calls.
+4.3 Authentication Module
+Sign-In / Login Screen:
+Fields: User ID, Password.
+Action: Standard security token authentication routing users to their respective dashboards based on role.
+Call to Action (CTA): "New User Sign Here" hyperlinked to the registration workflow.
+4.4 Feature Modules & Pages
+A. Course & Track Catalog
+Categorization: Group offerings into primary categories: MEAN, MERN, and DevOps.
+Stack Representation: Highlight technical competencies (e.g., MongoDB, Express, React, Node).
+B. Registration Workflow
+Capture user details, assign initial "Student" role permissions, and initiate onboarding or subscription prompts.
+C. External Data Integration
+Implement clean frontend presentation layers using Axios to call third-party REST APIs.
+D. FAQ Component
+Parse and render a local or cloud-hosted static JSON file (FAQ.json) into an accordion UI format.
+E. Subscription & Payment Gateway
+Payment Integration: Provide full API hooks to process credit cards or regional standard gateways (such as Paypal or RBI-compliant corporate payment channels).
+5. Role-Based Dashboard Specifications
+The Dashboard is a centralized module that dynamically alters its feature set depending on the logged-in user profile:
+                  ┌───────────────────────┐
+                  │   Unified Dashboard   │
+                  └───────────┬───────────┘
+                              │
+         ┌────────────────────┼────────────────────┐
+         ▼                    ▼                    ▼
+   [ Student ]           [ Faculty ]          [ Admin ]
+   ├── Progress Tracking ├── Assignment Review├── Full System CRUD
+   └── Assignment Sub.   └── Student Progress └── User Management
+5.1 Student View
+Modules: Displays enrolled modules.
+Assignments: Interface to download, view instructions, and upload completed tasks.
+Student Progress: Visual metric indicators (progress bars, completion percentages).
+5.2 Faculty View
+Modules Management: Overview of assigned courses.
+Assignment Dashboard: Evaluation queues for reviewing student code or test answers.
+Student Progress Monitoring: High-level roster views tracking performance and bottlenecks across the cohort.
+5.3 Admin View
+Full CRUD Suite: Complete create, read, update, and delete actions over courses, text content, and user profiles via custom API endpoints.
+User Management Console: Tools to modify user access privileges, promote accounts to Faculty status, or revoke subscriptions.
+6. Non-Functional Requirements
+Performance: SPA routing must ensure fast UI transitions; API payloads must favor light data shapes to minimize latency over mobile networks.
+Security: Enforce role-based access tokens across all REST endpoints to prevent unauthorized entry into Faculty or Admin modules.
+Extensibility: Component design must remain modular to allow seamless swapping between frontend web libraries (e.g., migrating from Angular Material to React variants) without rewriting core underlying API middleware.
+

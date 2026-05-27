@@ -1,0 +1,80 @@
+[
+  {
+    "id": "C1",
+    "code": "C1",
+    "title": "MERN Full Stack Mastery",
+    "category": "MERN",
+    "stack": ["MongoDB", "Express", "React", "Node.js"],
+    "price": 499,
+    "enrollments": 342,
+    "status": "Published",
+    "offer": { "label": "Launch Offer", "discount": "20% OFF", "price": 399 },
+    "description": "Build production-ready MERN applications with REST APIs and React SPA architecture.",
+    "featured": true
+  },
+  {
+    "id": "C2",
+    "code": "C2",
+    "title": "MEAN Enterprise Development",
+    "category": "MEAN",
+    "stack": ["MongoDB", "Express", "Angular", "Node.js"],
+    "price": 449,
+    "enrollments": 218,
+    "status": "Published",
+    "offer": { "label": "Early Bird", "discount": "15% OFF", "price": 382 },
+    "description": "Enterprise-grade MEAN stack training with Angular modules and scalable backends.",
+    "featured": true
+  },
+  {
+    "id": "C3",
+    "code": "C3",
+    "title": "DevOps & Cloud Pipelines",
+    "category": "DevOps",
+    "stack": ["Docker", "Kubernetes", "CI/CD", "AWS"],
+    "price": 549,
+    "enrollments": 156,
+    "status": "Draft",
+    "offer": { "label": "Bundle Deal", "discount": "25% OFF", "price": 412 },
+    "description": "Automate deployments, containerize apps, and master cloud-native DevOps workflows.",
+    "featured": true
+  },
+  {
+    "id": "C4",
+    "code": "C4",
+    "title": "React Advanced Patterns",
+    "category": "MERN",
+    "stack": ["React", "Redux", "TypeScript", "Testing"],
+    "price": 299,
+    "enrollments": 89,
+    "status": "Published",
+    "offer": null,
+    "description": "Deep dive into React hooks, state management, and component architecture.",
+    "featured": false
+  },
+  {
+    "id": "C5",
+    "code": "C5",
+    "title": "Node.js Microservices",
+    "category": "MEAN",
+    "stack": ["Node.js", "Express", "Redis", "GraphQL"],
+    "price": 379,
+    "enrollments": 64,
+    "status": "Draft",
+    "offer": { "label": "Limited Time", "discount": "10% OFF", "price": 341 },
+    "description": "Design and deploy microservices with Node.js and modern API patterns.",
+    "featured": false
+  },
+  {
+    "id": "C6",
+    "code": "C6",
+    "title": "Infrastructure as Code",
+    "category": "DevOps",
+    "stack": ["Terraform", "Ansible", "Jenkins", "Monitoring"],
+    "price": 429,
+    "enrollments": 41,
+    "status": "Published",
+    "offer": null,
+    "description": "Provision and manage cloud infrastructure with IaC best practices.",
+    "featured": false
+  }
+]

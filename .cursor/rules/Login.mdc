@@ -1,0 +1,32 @@
+---
+alwaysApply: true
+Logout module
+---
+
+## Login Module Creation
+- On succesfull login, The login button should automatically switch to a logout button.
+- On clicking the logout button user should be logged out. The button name should be switched to Sihn In again.
+
+## Registration
+
+- ALways use the PRD document under rules for reference
+- Registration module should take a input as a dropdown with value as "student" and "faculty"
+- Add a user ID field 
+- Registration module should have full name, phone, email and Preferred Track
+- Add a password field and apply business standards and best password policy practices
+- Create a new user and save the user and password details in the backend.
+- The newly created user should be able to login successfuly with the new credentials
+- The newly created user should be available under admin dashboard "/dashboard/admin" in "User Management" section
+- Store all the users creds in a local users.json file
+- Store all the courses related information in a local courses.json file
+
+##  Login Module Functionality
+
+- Make the Login  Page Responsive 
+- Login component is the part of Single Page Application
+- Maintain the dashboard for Student, Faculty & Admin
+
+ #Conditions to follow and implement: 
+Restrict the student to Add the Faculty & Admin. Student should not be able to Add the Faculty & Admin
+- Admin Can add and edit the Faculty & student 
+- Faculty can add & edit the student

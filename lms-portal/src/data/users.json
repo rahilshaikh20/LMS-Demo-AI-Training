@@ -1,0 +1,32 @@
+[
+  {
+    "userId": "student",
+    "role": "student",
+    "name": "Alex Student",
+    "email": "student@aiskills4you.com",
+    "phone": "",
+    "track": "MERN",
+    "status": "Active",
+    "passwordHash": "mock:cGFzc3dvcmQ="
+  },
+  {
+    "userId": "faculty",
+    "role": "faculty",
+    "name": "Dr. Morgan Faculty",
+    "email": "faculty@aiskills4you.com",
+    "phone": "",
+    "track": "MEAN",
+    "status": "Active",
+    "passwordHash": "mock:cGFzc3dvcmQ="
+  },
+  {
+    "userId": "admin",
+    "role": "admin",
+    "name": "Sam Admin",
+    "email": "admin@aiskills4you.com",
+    "phone": "",
+    "track": "DevOps",
+    "status": "Active",
+    "passwordHash": "mock:cGFzc3dvcmQ="
+  }
+]

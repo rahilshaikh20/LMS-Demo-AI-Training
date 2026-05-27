@@ -1,0 +1,17 @@
+---
+alwaysApply: true
+Admin for LMS using CUrsor  
+---
+
+## Admin rules to follow
+- A user with Admin login should have a dashboard to make a compare chart. 
+Compare the Course Enrolment status with Bar Chart. Bar chart should compare the courses with the total number of users enrolled
+
+- Use colors and design pattern to compliment existing application 
+- Admin should be able to add course from the "Course CRUD" section under available under admin dashboard "/dashboard/admin"
+- Always display the newly created users from Registration module under admin dashboard "/dashboard/admin" in "User Management" section
+- Admin should be allowed to edit the users and courses from the admin dashboard 
+- The bar chart should be dynamic and should be able to refresh when new data is added either from admin dashboard (like creating or updating existing users and /or courses)
+- The bar chart should  also be able to refresh when new user registers 
+- Create a new Refresh button on the top right to refresh the Bar chart
+- Store all the CRUD operations on users and courses in a local users.json and courses.json file respectively

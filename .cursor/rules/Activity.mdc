@@ -1,0 +1,12 @@
+---
+alwaysApply: true
+---
+
+## Activity module logic
+
+- Create a new 'Activity' module in Header along with Home, Courses, Login etc
+- On clicking on 'Activity' it should navigate to a new Activity page.
+- Page should have a Search option 'Find activity' where you can search for activity by ID
+- On cliking on submit, application to be directed to SWagger: "https://fakerestapi.azurewebsites.net/index.html". From swagger URL it should hit the endpoint "/api/v1/Activities/{id}" and serch by {id} from user input on activity screen.
+- The JSON ouput from the above endpoint should be displayed on the Activity page in tabular format
+- Always make the webtable responsive

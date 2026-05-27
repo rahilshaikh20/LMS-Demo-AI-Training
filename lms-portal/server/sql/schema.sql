@@ -1,0 +1,15 @@
+-- Run in phpMyAdmin (http://localhost/phpmyadmin) or MySQL CLI
+CREATE DATABASE IF NOT EXISTS lms_portal;
+USE lms_portal;
+
+CREATE TABLE IF NOT EXISTS Contact (
+  Id INT AUTO_INCREMENT PRIMARY KEY,
+  Name VARCHAR(100) NOT NULL,
+  Designation VARCHAR(100) NOT NULL,
+  Location VARCHAR(150) NOT NULL,
+  Subject VARCHAR(200) NOT NULL,
+  Message TEXT NOT NULL,
+  Email VARCHAR(150) NOT NULL,
+  Phone VARCHAR(30) NOT NULL,
+  CreatedAt TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
