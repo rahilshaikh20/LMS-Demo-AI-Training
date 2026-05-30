@@ -82,7 +82,7 @@ export default function Home() {
       </section>
 
       <SectionDivider title="Current Offers" subtitle="Promotional pricing on select tracks" />
-      <section className="section-block bg-zinc-950/30 px-4 pb-20 pt-4 sm:px-6 sm:pb-28">
+      <section className="section-block bg-black px-4 pb-20 pt-4 sm:px-6 sm:pb-28">
         <Container className="max-w-[1400px]">
           <CourseOffers />
         </Container>

@@ -66,7 +66,7 @@ export default function SignIn() {
                 autoComplete="current-password"
               />
               {error && (
-                <p className="mb-4 font-body text-sm text-red-700" role="alert">
+                <p className="mb-4 font-body text-sm text-red-400" role="alert">
                   {error}
                 </p>
               )}

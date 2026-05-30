@@ -83,7 +83,7 @@ export default function FacultyDashboard() {
             <Reveal delay={100}>
               <Card className="!bg-zinc-900/40">
                 <h3 className="mb-4 font-display text-2xl uppercase text-white">Cohort Progress</h3>
-                <Table responsive className="font-body text-sm text-white">
+                <Table responsive className="table-dark-noir font-body text-sm text-white">
                   <thead>
                     <tr>
                       <th>Student</th>

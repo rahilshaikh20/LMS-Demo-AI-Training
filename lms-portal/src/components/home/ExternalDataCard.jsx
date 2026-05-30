@@ -19,7 +19,7 @@ export default function ExternalDataCard() {
 
   if (error) {
     return (
-      <p className="py-8 text-center font-body text-sm text-red-700" role="alert">
+      <p className="py-8 text-center font-body text-sm text-red-400" role="alert">
         {error}
       </p>
     )
@@ -35,7 +35,7 @@ export default function ExternalDataCard() {
       </Reveal>
       <Reveal delay={100}>
         <Card className="!bg-black/60">
-          <Table responsive className="mb-0 font-body text-sm text-white">
+          <Table responsive className="table-dark-noir mb-0 font-body text-sm text-white">
             <thead>
               <tr>
                 <th>Name</th>

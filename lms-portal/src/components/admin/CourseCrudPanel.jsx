@@ -152,7 +152,7 @@ export default function CourseCrudPanel({ onDataChange }) {
                 </Col>
               </Row>
             )}
-            {error && <p className="mb-4 font-body text-sm text-red-700" role="alert">{error}</p>}
+            {error && <p className="mb-4 font-body text-sm text-red-400" role="alert">{error}</p>}
             <div className="flex flex-col gap-2 sm:flex-row">
               <Button type="submit" disabled={submitting}>
                 {submitting ? 'Saving...' : editingCode ? 'Update Course' : 'Add Course'}
@@ -165,7 +165,7 @@ export default function CourseCrudPanel({ onDataChange }) {
         {loading ? (
           <p className="label-upper text-zinc-500">Loading courses...</p>
         ) : (
-          <Table responsive className="font-body text-sm text-white">
+          <Table responsive className="table-dark-noir font-body text-sm text-white">
             <thead>
               <tr>
                 <th>Code</th>

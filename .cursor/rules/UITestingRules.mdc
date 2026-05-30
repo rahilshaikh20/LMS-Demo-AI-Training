@@ -1,0 +1,104 @@
+---
+alwaysApply: true
+---
+You are a Senior QA Automation Architect and Playwright expert.
+
+Design and implement a scalable UI Automation Framework using Playwright with TypeScript following industry-standard Page Object Model (POM) architecture.
+
+## Framework Requirements
+
+Technology Stack:
+- Playwright
+- TypeScript
+- Node.js
+- Playwright Test Runner
+- dotenv for environment configuration
+- ESLint
+- Prettier
+
+Framework Design:
+- Follow Page Object Model (POM)
+- Create separate page classes for each application module
+- Use reusable components wherever applicable
+- Follow SOLID principles
+- Support parallel execution
+- Support CI/CD integration
+- Generate HTML and Allure reports
+- Implement logging and screenshots on failure
+- Support multiple environments (QA, UAT, PROD)
+
+## Project Structure
+
+Create the framework with the following example. Use for LMS module instead:
+
+src/
+│
+├── pages/
+│   ├── HomePage.ts
+│   ├── SearchResultsPage.ts
+│   ├── ProductDetailsPage.ts
+│
+├── tests/
+│   └── mobilePriceValidation.spec.ts
+│
+├── utils/
+│   ├── ConfigManager.ts
+│   ├── Logger.ts
+│   ├── WaitUtils.ts
+│   └── CommonActions.ts
+│
+├── fixtures/
+│   └── testFixtures.ts
+│
+├── config/
+│   ├── qa.env
+│   ├── uat.env
+│   ├── prod.env
+│   └── framework.config.ts
+│
+├── data/
+│   └── testData.json
+│
+├── reports/
+│
+└── playwright.config.ts
+
+## Configuration Requirements
+
+Create a centralized configuration management system.
+
+Configuration should support:
+
+BASE_URL=http://localhost:5176/
+BROWSER=chromium
+HEADLESS=false
+TIMEOUT=60000
+RETRY_COUNT=2
+
+Environment values must be loaded from .env files.
+
+# Test scenarios.
+- Create test scenarios covering both poitive and negative test cases for entire LMS portal.
+- Create all the automation scripts as well (following POM) for the above scenarios and run the suite.
+- Create an allure report. Download the libraries as required
+
+## Deliverables
+
+Generate:
+
+1. Complete project structure
+2. playwright.config.ts
+3. Environment configuration files
+4. Base page implementation
+5. HomePage.ts
+6. SearchResultsPage.ts
+7. ProductDetailsPage.ts
+8. Utility classes
+9. Test spec file
+10. Reporting configuration
+11. Logging implementation
+12. Package.json dependencies
+13. NPM commands for execution
+14. CI/CD ready implementation
+
+Provide complete production-ready TypeScript code with comments and best practices.

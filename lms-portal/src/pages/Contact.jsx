@@ -56,7 +56,7 @@ export default function Contact() {
   }
 
   return (
-    <section className="px-4 pb-20 pt-28 sm:px-6">
+    <section className="bg-black px-4 pb-20 pt-28 sm:px-6">
       <Container className="max-w-[1400px]">
         <PageHeader
           label="Support"

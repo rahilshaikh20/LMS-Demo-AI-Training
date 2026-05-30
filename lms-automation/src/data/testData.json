@@ -1,0 +1,102 @@
+{
+  "validUsers": {
+    "student": { "userId": "student", "password": "password", "role": "student" },
+    "faculty": { "userId": "faculty", "password": "password", "role": "faculty" },
+    "admin": { "userId": "admin", "password": "password", "role": "admin" }
+  },
+  "invalidUsers": {
+    "wrongPassword": { "userId": "student", "password": "WrongPass123!" },
+    "unknownUser": { "userId": "ghostuser", "password": "password" },
+    "empty": { "userId": "", "password": "" }
+  },
+  "registration": {
+    "valid": {
+      "role": "student",
+      "name": "Test Automation User",
+      "phone": "9876543210",
+      "email": "auto.user@example.com",
+      "track": "MERN",
+      "password": "Passw0rd!23",
+      "confirmPassword": "Passw0rd!23"
+    },
+    "passwordMismatch": {
+      "role": "student",
+      "name": "Mismatch User",
+      "phone": "9876543210",
+      "email": "mismatch@example.com",
+      "track": "MERN",
+      "password": "Passw0rd!23",
+      "confirmPassword": "Different!23"
+    },
+    "weakPassword": {
+      "role": "student",
+      "name": "Weak Password User",
+      "phone": "9876543210",
+      "email": "weak@example.com",
+      "track": "MERN",
+      "password": "12345",
+      "confirmPassword": "12345"
+    },
+    "duplicate": {
+      "role": "student",
+      "userId": "student",
+      "name": "Duplicate User",
+      "phone": "9876543210",
+      "email": "dupe@example.com",
+      "track": "MERN",
+      "password": "Passw0rd!23",
+      "confirmPassword": "Passw0rd!23"
+    }
+  },
+  "contact": {
+    "valid": {
+      "name": "Jane Doe",
+      "designation": "QA Engineer",
+      "location": "Thane, Maharashtra",
+      "email": "jane.doe@example.com",
+      "phone": "9876543210",
+      "subject": "Course Inquiry",
+      "message": "I would like more information about the MERN track."
+    },
+    "invalidEmail": {
+      "name": "John Smith",
+      "designation": "Developer",
+      "location": "Mumbai",
+      "email": "not-an-email",
+      "phone": "9876543210",
+      "subject": "Test",
+      "message": "Testing invalid email validation."
+    },
+    "invalidPhone": {
+      "name": "John Smith",
+      "designation": "Developer",
+      "location": "Mumbai",
+      "email": "john.smith@example.com",
+      "phone": "123",
+      "subject": "Test",
+      "message": "Testing invalid phone validation."
+    }
+  },
+  "subscription": {
+    "validPayment": {
+      "name": "Card Holder",
+      "cardNumber": "4111111111111111",
+      "expiry": "12/29",
+      "cvv": "123"
+    },
+    "invalidCard": {
+      "name": "Card Holder",
+      "cardNumber": "123",
+      "expiry": "12/29",
+      "cvv": "123"
+    }
+  },
+  "activity": {
+    "validId": "1",
+    "invalidId": "999999999"
+  },
+  "externalData": {
+    "searchByName": "Leanne",
+    "searchNoMatch": "zzzznomatchzzzz"
+  }
+}

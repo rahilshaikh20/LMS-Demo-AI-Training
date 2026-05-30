@@ -39,7 +39,7 @@ export default function Subscription() {
   }
 
   return (
-    <section className="bg-zinc-950/30 px-4 pb-20 pt-28 sm:px-6">
+    <section className="bg-black px-4 pb-20 pt-28 sm:px-6">
       <Container className="max-w-[1100px]">
         <PageHeader
           label="Billing"
@@ -106,7 +106,7 @@ export default function Subscription() {
                       <Input label="CVV" name="cvv" value={form.cvv} onChange={handleChange} required placeholder="123" />
                     </Col>
                   </Row>
-                  {error && <p className="mb-4 font-body text-sm text-red-700">{error}</p>}
+                  {error && <p className="mb-4 font-body text-sm text-red-400">{error}</p>}
                   <Button type="submit" size="lg" className="w-full" disabled={loading}>
                     {loading ? 'Processing...' : `Subscribe — $${plans.find((p) => p.id === selectedPlan)?.price}/mo`}
                   </Button>

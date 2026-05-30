@@ -21,7 +21,7 @@ export default function StudentDashboard() {
   const userName = user?.name || 'Student'
 
   return (
-    <section className="bg-zinc-950/30 px-4 pb-20 pt-28 sm:px-6">
+    <section className="bg-black px-4 pb-20 pt-28 sm:px-6">
       <Container className="max-w-[1400px]">
         <PageHeader
           label="Student Portal"

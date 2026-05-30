@@ -30,7 +30,7 @@ export default function ExternalData() {
             <p className="py-12 text-center label-upper text-zinc-500">Fetching external data...</p>
           )}
           {error && (
-            <p className="mb-4 font-body text-sm text-red-700" role="alert">
+            <p className="mb-4 font-body text-sm text-red-400" role="alert">
               {error}
             </p>
           )}

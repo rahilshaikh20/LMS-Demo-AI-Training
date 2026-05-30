@@ -5,7 +5,7 @@ import faqData from '../data/FAQ.json'
 
 export default function FAQ() {
   return (
-    <section className="bg-zinc-900/40 px-4 pb-20 pt-28 sm:px-6">
+    <section className="bg-black px-4 pb-20 pt-28 sm:px-6">
       <Container className="max-w-[900px]">
         <PageHeader
           label="Help Center"
